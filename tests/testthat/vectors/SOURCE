@@ -1,0 +1,10 @@
+Test vectors of the Tidystudy specification. Do not edit these files.
+Update them with dev/update-vectors.R.
+
+spec-commit: ddd363260f5fd89904a7fd32332460d6f21a204d
+
+4f9383455ad148c3e2522e36946c008db4e9cc271adc24570d797cf0a07f0ca3  leaf.json
+7a7c450782ae0c1c216abdd2116c44ba7610f425af650a2f28184d65e13e285a  order.json
+8e738a4a16857ad523e76da57a68afef9f2cbac3ca1f8581a5b7d88ce70fe02e  part.json
+937ba36aed7760c3c23a35dd29000e59143af4b9167faf60f03a5f6b4c6e5903  record.json
+70796d61adf055d5a97403ca46e631670bd3fc5ec70a1e77e6500243c3a6b558  tree.json

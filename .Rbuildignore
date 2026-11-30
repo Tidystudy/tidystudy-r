@@ -1,0 +1,7 @@
+^\.github$
+^\.gitattributes$
+^dev$
+^LICENSE\.md$
+^README\.md$
+^tests/testthat/_problems$
+^tests/testthat/testthat-problems\.rds$

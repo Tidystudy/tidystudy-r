@@ -1,0 +1,23 @@
+Package: tidystudy
+Title: Keep Study Data as They Arrive and Show What Changed
+Version: 0.0.0.9000
+Authors@R:
+    person("Tim", "Bencker", email = "maintainer@example.org",
+           role = c("aut", "cre", "cph"))
+Description: Will keep study data as they arrive from a survey tool or a
+    file, record every value with its own hash, and compare the analysis file
+    with the raw data. This early prototype implements the core of version 0
+    of the Tidystudy record format and has no functions for users yet.
+License: Apache License (== 2.0)
+URL: https://github.com/Tidystudy/tidystudy-r
+BugReports: https://github.com/Tidystudy/tidystudy-r/issues
+Depends:
+    R (>= 4.5.0)
+Imports:
+    openssl,
+    tools
+Suggests:
+    jsonlite,
+    testthat (>= 3.0.0)
+Config/testthat/edition: 3
+Encoding: UTF-8
